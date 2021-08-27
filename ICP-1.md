@@ -45,6 +45,8 @@ Created a new project.
 
 Create a new .html file to the project.
 
+![](https://github.com/akonidala19/Demo/blob/main/Documents/Webstrom%20create%20htmlpage.png)
+
 
 
 
