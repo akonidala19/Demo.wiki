@@ -25,7 +25,10 @@ File added in GitHub desktop and commit file to project.
 
 Push file to the cloud.
 
+https://github.com/akonidala19/Demo/blob/main/Documents/github%20pushpage.png
+
 Checking file on cloud.
+
 
 
 
