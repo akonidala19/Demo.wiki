@@ -47,6 +47,12 @@ Create a new .html file to the project.
 
 ![](https://github.com/akonidala19/Demo/blob/main/Documents/Webstrom%20create%20htmlpage.png)
 
+![](https://github.com/akonidala19/Demo/blob/main/Documents/Webstorm%20code%20page.png)
+
+Run the current .html file and see the result.
+
+
+
 
 
 
