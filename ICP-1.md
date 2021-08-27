@@ -31,6 +31,18 @@ Checking file on cloud.
 
 https://github.com/akonidala19/Demo/blob/main/Documents/github%20after%20commit.png
 
+Creating an account using UMKC id in Web Storm IDE.
+
+Installing Web Storm IDE desktop.
+
+Successfully installed and logged in Web Storm IDE.
+
+Creating a new project in web storm.
+
+Created a new project.
+
+Create a new .html file to the project.
+
 
 
 
