@@ -12,6 +12,13 @@ Repository Created
 
 ![](https://github.com/akonidala19/Demo/blob/main/Documents/Repository%20Demo%20page.png)
 
+Install GitHub desktop.
+Installed GitHub desktop and signing in with the created account.
+Clone the project which we created
+After successful clone add a file to the project
+
+
+
 
 
 
