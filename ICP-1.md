@@ -21,6 +21,12 @@ After successful clone add a file to the project
 
 File added in GitHub desktop and commit file to project.
 
+![](https://github.com/akonidala19/Demo/blob/main/Documents/file%20commit%20page.png)
+
+Push file to the cloud.
+
+Checking file on cloud.
+
 
 
 
