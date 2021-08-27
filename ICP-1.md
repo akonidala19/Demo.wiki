@@ -17,6 +17,10 @@ Installed GitHub desktop and signing in with the created account.
 Clone the project which we created
 After successful clone add a file to the project
 
+![](https://github.com/akonidala19/Demo/blob/main/Documents/Textfile%20page.png)
+
+File added in GitHub desktop and commit file to project.
+
 
 
 
