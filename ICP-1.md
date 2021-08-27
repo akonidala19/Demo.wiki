@@ -2,6 +2,8 @@ Web Programming ICP1
 
 Created an account in github.com
 
+![](https://github.com/akonidala19/Demo/blob/main/Documents/Repository%20page.png)
+
 Create a new repository
 
 
