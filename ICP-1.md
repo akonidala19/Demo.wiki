@@ -25,11 +25,11 @@ File added in GitHub desktop and commit file to project.
 
 Push file to the cloud.
 
-https://github.com/akonidala19/Demo/blob/main/Documents/github%20pushpage.png
+![](https://github.com/akonidala19/Demo/blob/main/Documents/github%20pushpage.png)
 
 Checking file on cloud.
 
-https://github.com/akonidala19/Demo/blob/main/Documents/github%20after%20commit.png
+![](https://github.com/akonidala19/Demo/blob/main/Documents/github%20after%20commit.png)
 
 Creating an account using UMKC id in Web Storm IDE.
 
