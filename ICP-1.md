@@ -51,6 +51,8 @@ Create a new .html file to the project.
 
 Run the current .html file and see the result.
 
+![](https://github.com/akonidala19/Demo/blob/main/Documents/web%20output.png)
+
 
 
 
