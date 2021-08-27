@@ -29,6 +29,8 @@ https://github.com/akonidala19/Demo/blob/main/Documents/github%20pushpage.png
 
 Checking file on cloud.
 
+https://github.com/akonidala19/Demo/blob/main/Documents/github%20after%20commit.png
+
 
 
 
