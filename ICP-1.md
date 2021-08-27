@@ -10,6 +10,8 @@ Create a new repository
 
 Repository Created
 
+![](https://github.com/akonidala19/Demo/blob/main/Documents/Repository%20Demo%20page.png)
+
 
 
 
