@@ -41,6 +41,8 @@ Creating a new project in web storm.
 
 Created a new project.
 
+![](https://github.com/akonidala19/Demo/blob/main/Documents/Screen%20Shot%202021-08-27%20at%204.48.47%20PM.png)
+
 Create a new .html file to the project.
 
 
