@@ -31,6 +31,10 @@ Checking file on cloud.
 
 ![](https://github.com/akonidala19/Demo/blob/main/Documents/github%20after%20commit.png)
 
+Creating a new branch and making some changes in the existing files and then do the pull request
+
+![](https://github.com/akonidala19/Demo/blob/main/Documents/Successfull%20pull%20request.png)
+
 Creating an account using UMKC id in Web Storm IDE.
 
 Installing Web Storm IDE desktop.
