@@ -35,6 +35,15 @@ Creating a new branch and making some changes in the existing files and then do 
 
 ![](https://github.com/akonidala19/Demo/blob/main/Documents/Successfull%20pull%20request.png)
 
+Creating a fork by clicking on the fork button on the top right of the github page.
+I have forked the angular page which you can see in the below screenshot
+
+![](https://github.com/akonidala19/Demo/blob/main/Documents/fork%20ssht.png)
+
+Creating a sample issue by clicking the issue button and I have created a sample issue like below
+
+
+
 Creating an account using UMKC id in Web Storm IDE.
 
 Installing Web Storm IDE desktop.
