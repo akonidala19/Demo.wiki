@@ -42,7 +42,7 @@ I have forked the angular page which you can see in the below screenshot
 
 Creating a sample issue by clicking the issue button and I have created a sample issue like below
 
-
+![](https://github.com/akonidala19/Demo/blob/main/Documents/Issue%20ssht.png)
 
 Creating an account using UMKC id in Web Storm IDE.
 
